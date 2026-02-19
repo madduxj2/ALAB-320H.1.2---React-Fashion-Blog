@@ -1,0 +1,78 @@
+html {
+  border-left: 5px solid lightgray;
+}
+
+body {
+  min-height: 100vh;
+  font-family: sans-serif;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+header,
+main,
+footer {
+  padding: 1rem 2rem;
+}
+
+h1 {
+  color: tomato;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+.nav {
+  padding: 0;
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.nav--top {
+  justify-content: space-between;
+}
+
+.nav--top a {
+  color: lightgray;
+  text-decoration: none;
+}
+
+.nav--footer a {
+  color: tomato;
+  text-decoration: none;
+}
+
+article h3 {
+  font-size: 2rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.continue {
+  display: block;
+  text-align: right;
+  font-weight: bold;
+  color: tomato;
+  text-decoration: none;
+}
+
+article {
+  margin-bottom: 4rem;
+  border-bottom: 1px solid lightgray;
+  padding-bottom: 2rem;
+}
+
+article p::first-letter {
+  color: lightgray;
+  font-size: 3rem;
+  float: left;
+  line-height: 1;
+  padding-right: 0.5rem;
+}
+
+.copyright {
+  color: lightgray;
+}
